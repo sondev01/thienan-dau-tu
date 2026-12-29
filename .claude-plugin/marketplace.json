@@ -1,0 +1,16 @@
+{
+  "name": "thienan-dau-tu",
+  "owner": {
+    "name": "Phòng Đầu tư"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Đầu tư: 3 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-dau-tu",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Đầu tư: 3 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
